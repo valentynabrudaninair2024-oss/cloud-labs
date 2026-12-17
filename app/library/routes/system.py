@@ -9,7 +9,7 @@ bp = Blueprint("system", __name__)
 
 @bp.get("/")
 def index():
-    return jsonify({"service": "library api", "status": "running",
+    return jsonify({"service": "library api", "status": "running", "version": "2" ,
                     "resources": ["/libraries", "/books", "/authors", "/genres",
                                   "/readers", "/librarians", "/loans", "/holdings"]})
 
